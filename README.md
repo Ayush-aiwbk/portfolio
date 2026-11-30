@@ -9,6 +9,8 @@ Featuring work across **In-Browser Language Models (Transformers.js, ONNX Runtim
 - **Portfolio**: [https://ayush-aiwbk.github.io/portfolio/](https://ayush-aiwbk.github.io/portfolio/)
 - **Latent — LLM Pipelines Explorer**: [https://llm-pipe-lines-ft-ayush.vercel.app/](https://llm-pipe-lines-ft-ayush.vercel.app/)
 - **Perplexity Explorer**: [https://ayush-aiwbk.github.io/perplexity-explorer/](https://ayush-aiwbk.github.io/perplexity-explorer/)
+- **S&AI IoT-For-Beginners Defense**: [https://ayush-aiwbk.github.io/IoT-For-Beginners/](https://ayush-aiwbk.github.io/IoT-For-Beginners/)
+- **10-Task Full Video Defense**: [https://github.com/Ayush-aiwbk/IoT-For-Beginners/releases/tag/v1.0-submission](https://github.com/Ayush-aiwbk/IoT-For-Beginners/releases/tag/v1.0-submission)
 
 ## Connect
 
